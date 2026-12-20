@@ -1,0 +1,15 @@
+# binarki
+matmul_omp
+matmul_cuda
+matmul_omp_target
+*.exe
+*.o
+*.obj
+
+# wyniki z lokalnego uruchomienia run_all.sh (zapisane pomiary są w results/)
+/wyniki.csv
+*.log
+
+# IDE
+.vscode/
+.vs/
