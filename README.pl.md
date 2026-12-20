@@ -1,5 +1,7 @@
 # Mnożenie macierzy: OpenMP vs CUDA
 
+[English version](README.md)
+
 Porównanie tego samego problemu (C = A·B, `float`, `A[i] = i % 100`, `B[i] = (2i) % 100`) w kilku wersjach:
 na CPU z OpenMP, na GPU w CUDA i na GPU przez OpenMP offload (`target`).
 
@@ -61,6 +63,12 @@ GFLOPS = 2N³ / czas. W CUDA czas kernela i kopiowanie (H2D/D2H) są mierzone os
 
 Laptop: Intel Core i7-12650H (16 wątków) + NVIDIA GeForce RTX 4050 Laptop GPU, Ubuntu w WSL.
 Pełne dane: [`results/wyniki_rtx4050_i7-12650h.csv`](results/wyniki_rtx4050_i7-12650h.csv).
+
+![GFLOPS w funkcji N](results/gflops_vs_n.png)
+
+![Skalowanie OpenMP](results/omp_scaling.png)
+
+Wykresy generuje `python3 scripts/plot_results.py` (wymaga matplotlib).
 
 | Wariant | N = 1024 | N = 2048 | N = 4096 |
 |---|---:|---:|---:|
