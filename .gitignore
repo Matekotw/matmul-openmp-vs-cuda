@@ -13,3 +13,4 @@ matmul_omp_target
 # IDE
 .vscode/
 .vs/
+__pycache__/
