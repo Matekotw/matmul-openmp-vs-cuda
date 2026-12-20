@@ -120,3 +120,7 @@ Najważniejsze obserwacje:
 - kopiowanie wiersz po wierszu (N × `cudaMemcpy`) jest wolne – dane są ciągłe, więc wystarcza jedno kopiowanie,
 - bez sprawdzania błędów kernel z złym `-arch` "działa" i zwraca zera – stąd makro `CUDA_CHECK`,
 - `no kernel image is available for execution on the device` = złe `-arch` (A100 → `sm_80`, RTX 4050 → `sm_89`).
+
+## Licencja
+
+MIT – szczegóły w pliku [LICENSE](LICENSE).
